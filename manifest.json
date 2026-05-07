@@ -1,0 +1,22 @@
+{
+  "id": "me.xtawfik.codex-plusplus-package-run",
+  "name": "Package Run",
+  "version": "0.1.0",
+  "githubRepo": "xtawfik/codex-plusplus-package-run",
+  "description": "Shows package.json scripts inside Codex's native file viewer and sends selected commands to the terminal.",
+  "author": {
+    "name": "Mohamed Tawfik",
+    "url": "https://github.com/xtawfik"
+  },
+  "tags": [
+    "package",
+    "scripts",
+    "terminal"
+  ],
+  "scope": "both",
+  "main": "index.js",
+  "permissions": [
+    "ipc",
+    "filesystem"
+  ]
+}
